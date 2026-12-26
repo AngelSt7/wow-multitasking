@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import { useChromeStorage } from '../../hooks/useGoogleStorage';
 import type { UserPreferences } from '../../interfaces';
-import '../../App.css';
+import '../../a_remaster/entries/popup/css/index.css'
 
 export const DateTimeFixed = () => {
   const [info, setInfo] = useState<string>('');

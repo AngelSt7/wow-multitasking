@@ -75,7 +75,7 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
       return true;
     }
 
-    case 'APPLY_SESSION_DATA': {
+    case 'REBUILD_SESSION': {
       if (message.data && typeof message.data === 'object') {
         chrome.storage.local.set(message.data, () => {
           sendResponse({ ok: true });

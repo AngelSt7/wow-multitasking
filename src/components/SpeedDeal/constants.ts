@@ -57,10 +57,12 @@ export const DEFAULT_PREFS = {
   position: "corner",
   mode: "onPress",
   autoSearchPronto: false,
+  popover: "purple"
 } satisfies {
   position: "corner" | "vertical";
   mode: "onPress" | "alwaysOpen";
   autoSearchPronto: boolean;
+  popover: "purple" | "type" | "blue" | "gold";
 };
 
 export const MESES: Record<string, number> = {

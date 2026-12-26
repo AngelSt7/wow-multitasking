@@ -1,6 +1,12 @@
 interface CacheStorageStructure {
     expires: number;
-    data: Record<string | number, number>;
+    data: Record<string | number, CacheItem>;
+}
+
+export interface CacheItem {
+    visitId: number; // para reprogramar
+    csgId: number; // para buscar
+    clientId: number;
 }
 
 export class CacheCodesService {
@@ -17,15 +23,19 @@ export class CacheCodesService {
     /**
      * Procesa la respuesta cruda de la API y extrae el mapa de CSG.
      */
-    public static getCsgMap(raw: any): Record<string | number, number> {
-        const result: Record<string | number, number> = {};
+    public static getCsgMap(raw: any): Record<string | number, CacheItem> {
+        const result: Record<string | number, CacheItem> = {};
         const rows = raw?.data?.data || [];
-
+        console.log("data process", rows)
         for (const item of rows) {
             for (const key in item) {
                 const visit = item[key]?.visit;
                 if (visit?.csg?.code && visit?.csg?.id) {
-                    result[visit.csg.code] = visit.csg.id;
+                    result[visit.csg.code] = {
+                        visitId: visit.id,
+                        csgId: visit.csg.id,
+                        clientId: visit.csg.client_id
+                    };
                 }
             }
         }

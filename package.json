@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build:css": "npx @tailwindcss/cli -i src/hero.css -o public/assets/hero.css",
+    "build:css": "npx @tailwindcss/cli -i src/a_remaster/entries/popup/css/hero.css -o public/assets/hero.css",
     "build": "npm run build:css && tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"

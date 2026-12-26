@@ -1,3 +1,22 @@
+export const PopoverOptions = [
+  {
+    label: "default",
+    value: "default",
+  },
+  {
+    label: "neon",
+    value: "neon",
+  },
+  {
+    label: "glass",
+    value: "glass",
+  },
+  {
+    label: "elegant",
+    value: "elegant",
+  }
+]
+
 export function TabGroup<T extends string>({
   label,
   options,
@@ -12,14 +31,14 @@ export function TabGroup<T extends string>({
   return (
     <div className="flex flex-col gap-1.5">
       <p className="text-[#555] text-[10px] font-bold uppercase tracking-widest px-1">{label}</p>
-      <div className="flex gap-1.5">
+      <div className="grid grid-cols-2 gap-1.5">
         {options.map(({ value: val, label: lbl, Icon }) => {
           const isActive = value === val
           return (
             <button
               key={val}
               onClick={() => onChange(val)}
-              className={`flex-1 flex items-center justify-center gap-2 rounded-xl px-3 py-2.5
+              className={`w-full flex-1 flex items-center justify-center gap-2 rounded-xl px-3 py-2.5
                           border transition-all duration-200 cursor-pointer
                           ${isActive
                   ? 'bg-orange-500/10 border-orange-500/40 text-orange-400'

@@ -5,7 +5,8 @@ const MULTITASKING_KEY = 'multitasking';
 const defaultMultitasking: MultitaskingPrefs = {
     position: 'corner',
     mode: 'onPress',
-    autoSearchPronto: false
+    autoSearchPronto: false,
+    popover: "purple"
 };
 
 const validateContext = () => typeof chrome !== 'undefined' && chrome.storage?.local;
@@ -30,6 +31,7 @@ export function useMultitaskingPrefs() {
                         position: raw.position === 'vertical' ? 'vertical' : 'corner',
                         mode: raw.mode === 'alwaysOpen' ? 'alwaysOpen' : 'onPress',
                         autoSearchPronto: raw.autoSearchPronto === true,
+                        popover: raw.popover || 'purple',
                     });
                 }
             } catch (error: any) {
@@ -51,6 +53,7 @@ export function useMultitaskingPrefs() {
                             position: raw.position === 'vertical' ? 'vertical' : 'corner',
                             mode: raw.mode === 'alwaysOpen' ? 'alwaysOpen' : 'onPress',
                             autoSearchPronto: raw.autoSearchPronto === true,
+                            popover: raw.popover || 'purple',
                         });
                     }
                 }

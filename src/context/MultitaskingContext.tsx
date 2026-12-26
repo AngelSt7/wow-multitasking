@@ -6,7 +6,8 @@ const MULTITASKING_KEY = 'multitasking';
 const defaultMultitasking: MultitaskingPrefs = { 
   position: 'corner', 
   mode: 'onPress', 
-  autoSearchPronto: false 
+  autoSearchPronto: false,
+  popover: "purple"
 };
 
 interface MultitaskingContextType {
@@ -39,6 +40,7 @@ export function MultitaskingProvider({ children }: { children: React.ReactNode }
             position: raw.position === 'vertical' ? 'vertical' : 'corner',
             mode: raw.mode === 'alwaysOpen' ? 'alwaysOpen' : 'onPress',
             autoSearchPronto: raw.autoSearchPronto === true,
+            popover: raw.popover || 'purple',
           });
         }
       } catch (error) {
@@ -61,6 +63,7 @@ export function MultitaskingProvider({ children }: { children: React.ReactNode }
               position: raw.position === 'vertical' ? 'vertical' : 'corner',
               mode: raw.mode === 'alwaysOpen' ? 'alwaysOpen' : 'onPress',
               autoSearchPronto: raw.autoSearchPronto === true,
+              popover: raw.popover || 'purple',
             });
           }
         }

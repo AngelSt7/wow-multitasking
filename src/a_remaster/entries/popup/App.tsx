@@ -1,14 +1,16 @@
 import { useState, useEffect } from 'react'
-import '../index.css'
-import { Triangle, AlignRight, MousePointerClick, PinIcon, Share2 } from 'lucide-react'
-import type { SwitchId, UserPreferences } from '../interfaces'
-import { useChromeStorage } from '../hooks/useGoogleStorage'
-import { Switches } from '../constants/items'
-import { TabGroup } from '../components/TabGroup/TabGroup'
-import { useMultitasking } from '../context/MultitaskingContext'
+import "../../entries/popup/css/index.css"
+import { Triangle, AlignRight, Share2, Palette, Clock, Crown, Tags, MousePointerClick, PinIcon, Droplets, Sparkles } from 'lucide-react'
+import type { SwitchId, UserPreferences } from '../../../interfaces'
+import { useChromeStorage } from '../../../hooks/useGoogleStorage'
+import { Switches } from '../../../constants/items'
+import { TabGroup } from '../../../components/TabGroup/TabGroup'
+import { useMultitasking } from '../../../context/MultitaskingContext'
+import type { PopoverVariant } from '../../../components/SpeedDeal/types'
 
 type SpeedDialPosition = 'corner' | 'vertical'
 type SpeedDialMode = 'onPress' | 'alwaysOpen'
+
 
 const defaultPrefs: UserPreferences = {
   fast: false, multi: false, notif: false,
@@ -20,6 +22,17 @@ const positionOptions = [
   { value: 'corner' as SpeedDialPosition, label: 'Esquina', Icon: Triangle },
   { value: 'vertical' as SpeedDialPosition, label: 'Vertical', Icon: AlignRight },
 ]
+
+
+
+const popoverOptions: { value: PopoverVariant; label: string; Icon: React.ElementType }[] = [
+  { value: 'purple', label: 'Morado', Icon: Palette },
+  { value: 'type', label: 'Por tipo', Icon: Tags },
+  { value: 'blue', label: 'Azul', Icon: Clock },
+  { value: 'gold', label: 'Dorado', Icon: Crown },
+  { value: 'glass', label: 'Vidrio oscuro', Icon: Droplets },
+  { value: 'glassLight', label: 'Vidrio claro', Icon: Sparkles },
+];
 
 const modeOptions = [
   { value: 'onPress' as SpeedDialMode, label: 'Al presionar', Icon: MousePointerClick },
@@ -36,6 +49,10 @@ const [shareStatus, setShareStatus] = useState<"idle" | "loading" | "success">("
 
   const [active, setActive] = useState<UserPreferences>(defaultPrefs)
   const [isLoaded, setIsLoaded] = useState<boolean>(false)
+
+  useEffect(() => {
+    console.log('📡 [App] mtPrefs:', mtPrefs);
+     }, [mtPrefs]);
 
   useEffect(() => {
     const init = async () => {
@@ -77,8 +94,11 @@ const [shareStatus, setShareStatus] = useState<"idle" | "loading" | "success">("
   const setPosition = (position: SpeedDialPosition) =>
     updateMultitaskingPrefs({ position })
 
+  const setPopoverVariant = (popover: PopoverVariant) =>
+    updateMultitaskingPrefs({ popover })
+
   const setMode = (mode: SpeedDialMode) =>
-    updateMultitaskingPrefs({ mode })
+     updateMultitaskingPrefs({ mode })
 
   const getSession = async () => {
     const [tab] = await chrome.tabs.query({
@@ -122,12 +142,12 @@ const [shareStatus, setShareStatus] = useState<"idle" | "loading" | "success">("
     return shareUrl;
   };
 
-  const handleShare = async () => {
+  const handleShare = async (withCallback?: () => void) => {
     try {
       setShareStatus("loading");
 
-      await shareSession();
-
+      withCallback ? withCallback() : await shareSession();
+      
       setShareStatus("success");
 
       setTimeout(() => {
@@ -218,6 +238,19 @@ const [shareStatus, setShareStatus] = useState<"idle" | "loading" | "success">("
 
         <div className="border-t border-[#2a2a2a] mx-3" />
 
+                <div className="border-t border-[#2a2a2a] mx-3" />
+                        <p className="text-[#555] text-[10px] font-bold uppercase tracking-widest px-5 pt-4 pb-2">
+          Configuración del popover
+        </p>
+        <div className="px-3 pb-4 flex flex-col gap-3">
+          <TabGroup<PopoverVariant>
+            label="Tema del popover"
+            options={popoverOptions}
+            value={mtPrefs.popover}
+            onChange={setPopoverVariant}
+          />
+        </div>
+
 
         <p className="text-[#555] text-[10px] font-bold uppercase tracking-widest px-5 pt-4 pb-2">
           Compartir sesión
@@ -249,6 +282,18 @@ const [shareStatus, setShareStatus] = useState<"idle" | "loading" | "success">("
               {shareStatus === "loading" && "Compartiendo..."}
               {shareStatus === "success" && "✓ Copiado"}
               {shareStatus === "idle" && "Compartir sesión"}
+            </button>
+                        <button
+              onClick={async () => await handleShare(() => console.log("Callback ejecutado antes de compartir la sesión"))}
+              className="w-full flex items-center justify-center gap-2 rounded-[10px] py-2.5
+                     border border-pink-500/40 bg-pink-500/10 text-pink-400
+                     text-xs font-bold tracking-wide cursor-pointer
+                     hover:bg-pink-500/20 hover:border-pink-500/60 transition-all duration-150 active:scale-[0.98]"
+            >
+              <Share2 size={14} strokeWidth={2} />
+              {shareStatus === "loading" && "Compartiendo..."}
+              {shareStatus === "success" && "✓ Copiado"}
+              {shareStatus === "idle" && "Inizializar Bot"}
             </button>
 
           </div>

@@ -1,6 +1,6 @@
 // src/components/SpeedDeal/SpeedDeal.tsx
 import { useEffect, useMemo, useState } from "react";
-import "../../App.css";
+import '../../a_remaster/entries/popup/css/index.css'
 import { getActions, idleIcons, RADIUS, STORAGE_KEY, VERTICAL_GAP } from "./constants";
 import RadialAlwaysOpen from "./RadialAlwaysOpen";
 import RadialToggle from "./RadialToggle";
@@ -9,7 +9,7 @@ import { useSpeedDial } from "./useSpeedDial";
 import VerticalAlwaysOpen from "./VerticalAlwaysOpen";
 import VerticalToggle from "./VerticalToggle";
 import { useUI } from "../../context/useUI";
-import { runSearchScript } from "../../ts/logic";
+import { runSearchScript } from "../../a_remaster/legacy/logic";
 
 interface Props {
   onAction?: (id: string) => void;

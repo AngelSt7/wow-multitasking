@@ -24,7 +24,7 @@
     "tabs"
   ],
   "background": {
-    "service_worker": "src/background/background-pronto.background.ts",
+    "service_worker": "src/a_remaster/entries/background/index.ts",
     "type": "module"
   },
   "host_permissions": [
@@ -48,7 +48,8 @@
         "*://sgc.wowperu.pe/*"
       ],
       "js": [
-        "src/content/sgc.script.ts"
+        "src/content/sgc.script.ts",
+        "src/a_remaster/entries/content/sgc.entry.ts"
       ],
       "run_at": "document_start"
     },
@@ -86,3 +87,5 @@
     }
   ]
 }
+
+

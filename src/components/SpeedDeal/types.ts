@@ -3,9 +3,11 @@ import type { LucideProps } from "lucide-react";
 // ─── Types ───────────────────────────────────────────────────────────────────
 export type SpeedDialPosition = "corner" | "vertical";
 export type SpeedDialMode = "onPress" | "alwaysOpen";
+export type PopoverVariant = 'purple' | 'type' | 'blue' | 'gold' | 'glass' | 'glassLight';
 
 export interface MultitaskingPrefs {
   position: SpeedDialPosition;
+  popover: PopoverVariant;
   mode: SpeedDialMode;
   autoSearchPronto: boolean;
 }

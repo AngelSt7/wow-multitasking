@@ -3,7 +3,7 @@ import type { MultitaskingPrefs } from "../components/SpeedDeal/types";
 export class PreferencesService {
 
     private static readonly MULTITASKING_KEY = 'multitasking';
-    private static readonly defaultMultitasking: MultitaskingPrefs = { position: 'corner', mode: 'onPress', autoSearchPronto: false }
+    private static readonly defaultMultitasking: MultitaskingPrefs = { position: 'corner', mode: 'onPress', autoSearchPronto: false, popover: "purple" };
 
     static async getPreferences(): Promise<MultitaskingPrefs> {
         this.validateContext();
@@ -18,6 +18,7 @@ export class PreferencesService {
                 position: raw.position === 'vertical' ? 'vertical' : 'corner',
                 mode: raw.mode === 'alwaysOpen' ? 'alwaysOpen' : 'onPress',
                 autoSearchPronto: raw.autoSearchPronto === true,
+                popover: raw.popover || 'purple',
             };
 
         } catch (error: any) {

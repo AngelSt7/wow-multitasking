@@ -7,6 +7,7 @@ export function parsePrefs(raw: Partial<MultitaskingPrefs>): MultitaskingPrefs {
     position: raw.position === "vertical" ? "vertical" : "corner",
     mode:     raw.mode === "alwaysOpen"   ? "alwaysOpen" : "onPress",
     autoSearchPronto: raw.autoSearchPronto === true,
+    popover: raw.popover || "purple",
   };
 }
 

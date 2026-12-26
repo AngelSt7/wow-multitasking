@@ -5,7 +5,7 @@
     const open = XHR.open;
     const send = XHR.send;
 
-    XHR.open = function(method, url) {
+    XHR.open = function(__, url) {
         this._url = url;
         return open.apply(this, arguments);
     };

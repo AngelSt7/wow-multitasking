@@ -1,4 +1,5 @@
-const clear = [
+const clear = 
+[
   {
     "key": "JHORDY PINEDO MOZOMBITE",
     "value": 40238
@@ -194,10 +195,6 @@ const clear = [
   {
     "key": "Cristhian Palian Flores",
     "value": 39524
-  },
-  {
-    "key": "PAUL RODRIGO PAZ MAMANI",
-    "value": 39523
   },
   {
     "key": "Yeison Mauricio  Munaya Peña",
@@ -1108,6 +1105,10 @@ const clear = [
     "value": 5872
   },
   {
+    "key": "TITO MARTIN LATORRE VALDIVIA",
+    "value": 40527
+  },
+  {
     "key": "BEIMER DIAZ MENDOZA",
     "value": 5803
   },
@@ -1138,22 +1139,422 @@ const clear = [
   {
     "key": "Clever Gonzalo Acensio Lopez",
     "value": 598
+  },
+  {
+    "key": "PABLO ROGER TELLO URBANO",
+    "value": 41674
+  },
+  {
+    "key": "Elias Jaime Mamani laurencio",
+    "value": 41673
+  },
+  {
+    "key": "ANTONY CLEYTON RETIS  FABIAN",
+    "value": 41672
+  },
+  {
+    "key": "LINCOL  SANTIAGO MARTEL",
+    "value": 41671
+  },
+  {
+    "key": "YOMEL RICARDO RODRIGUEZ DEPAZ",
+    "value": 41627
+  },
+  {
+    "key": "ELMER ALAMIRO URIARTE SALDAÑA",
+    "value": 41626
+  },
+  {
+    "key": "RICARD RODRIGUEZ LLONTOP",
+    "value": 41625
+  },
+  {
+    "key": "Mariana Pilar  Bermudez  Lopez",
+    "value": 41608
+  },
+  {
+    "key": "ROSBEL KENNETH MARTINEZ GOMEZ",
+    "value": 41606
+  },
+  {
+    "key": "Abiles Anival  Valdeon Mallqui",
+    "value": 41604
+  },
+  {
+    "key": "Kelving Francisco Hernández   pecho ",
+    "value": 41567
+  },
+  {
+    "key": "JONATAN ALEXIS MESIAS  VASQUEZ",
+    "value": 41565
+  },
+  {
+    "key": "EDINSON ORLANDO  MORENO  RAMOS",
+    "value": 41540
+  },
+  {
+    "key": "JUSTO CESAR CARDENAS RODRIGUEZ",
+    "value": 41538
+  },
+  {
+    "key": "JEAN PIER  FALCON SALAZAR",
+    "value": 41533
+  },
+  {
+    "key": "Luis Alberto  Manrique  Montoya",
+    "value": 41532
+  },
+  {
+    "key": "ADRIEL AIAN ESPINOZA PEÑA",
+    "value": 41531
+  },
+  {
+    "key": "Elvis Jeysson Flores  Toledo",
+    "value": 41530
+  },
+  {
+    "key": "JHOY AMASIFUEN VALDIVIA",
+    "value": 41501
+  },
+  {
+    "key": "YOB ALETSI PIMENTEL ATACHAHUA",
+    "value": 41499
+  },
+  {
+    "key": "JESUS JHONAIKER CAMPOS MIRANDA",
+    "value": 41498
+  },
+  {
+    "key": "Robert Isaac PARIONA CCANTO",
+    "value": 41494
+  },
+  {
+    "key": "JOHN DENNIS CORONEL  ABAD",
+    "value": 41493
+  },
+  {
+    "key": "PAUL RODRIGO PAZ MAMANI",
+    "value": 41492
+  },
+  {
+    "key": "ELIAS TELLO GUERRERO",
+    "value": 41491
+  },
+  {
+    "key": "Marciano Roman Llontop Periche",
+    "value": 41489
+  },
+  {
+    "key": "GREY HUACCHILLO PEÑA",
+    "value": 41480
+  },
+  {
+    "key": "JAIME ELOY CRUZ GUTIÉRREZ",
+    "value": 41479
+  },
+  {
+    "key": "Wilder Paul Abad Medina",
+    "value": 41463
+  },
+  {
+    "key": "Pascual Enriquez Pascual",
+    "value": 41461
+  },
+  {
+    "key": "LUIS ANGEL ESPEZA YUGARTE",
+    "value": 41460
+  },
+  {
+    "key": "Luis Miguel Velasquez Torrealba",
+    "value": 41459
+  },
+  {
+    "key": "RAY PAUL PACOHUANACO QUISPE",
+    "value": 41458
+  },
+  {
+    "key": "ALEX JAVIN RENGIFO MARIN",
+    "value": 41446
+  },
+  {
+    "key": "PALMIR YUME SALIN",
+    "value": 41443
+  },
+  {
+    "key": "PERCY MUSSOLINI ROJAS  NAZAR",
+    "value": 41342
+  },
+  {
+    "key": "JORGE LUIS ELESCANO CALDERON",
+    "value": 41328
+  },
+  {
+    "key": "MAX ALVIN TORRES SOLANO",
+    "value": 41327
+  },
+  {
+    "key": "Lizbeth Yeraldine  Cordova Vivanco",
+    "value": 41324
+  },
+  {
+    "key": "DANIEL ALBERTO RAMOS  ORTIZ",
+    "value": 41323
+  },
+  {
+    "key": "Yerson  Hernando  Becerra Herrera",
+    "value": 41298
+  },
+  {
+    "key": "JOSUE PERALES APAZA",
+    "value": 41269
+  },
+  {
+    "key": "FARID JOSEPH  TIHUAY  NAJAR",
+    "value": 41236
+  },
+  {
+    "key": "JUNIOR DELIO AYLLON ORTIZ",
+    "value": 41229
+  },
+  {
+    "key": "TERRY ANDERSON LOPEZ PEZO",
+    "value": 41227
+  },
+  {
+    "key": "ROMULO BALTAZAR PEÑA CAMACHO",
+    "value": 41206
+  },
+  {
+    "key": "EVER QUIROZ LOPEZ",
+    "value": 41205
+  },
+  {
+    "key": "DEYMER NILDER PARAGUAY VASQUEZ",
+    "value": 41158
+  },
+  {
+    "key": "PETHER HUAMAN  CHAÑI",
+    "value": 41157
+  },
+  {
+    "key": "NIKE ROLY RAMOS REGALADO",
+    "value": 41154
+  },
+  {
+    "key": "JIMMI DIDIER QUINTO TAYPE",
+    "value": 41153
+  },
+  {
+    "key": "Hector Gomez Davila ",
+    "value": 41151
+  },
+  {
+    "key": "elvis jhon zarate vergaray",
+    "value": 41147
+  },
+  {
+    "key": "Reynaldo Fasanando  Sánchez",
+    "value": 41123
+  },
+  {
+    "key": "Denix Pilco Arellano",
+    "value": 41122
+  },
+  {
+    "key": "Lex aler Bocanegra torres ",
+    "value": 41121
+  },
+  {
+    "key": "JAIME GIL VENTURA",
+    "value": 41083
+  },
+  {
+    "key": "Juan Diego RAMIREZ BRONCANO",
+    "value": 41081
+  },
+  {
+    "key": " NIQUEL MELQUIADES CRUZ SANTACRUZ",
+    "value": 41080
+  },
+  {
+    "key": "Gregorio Percy Yaranga Cano",
+    "value": 41079
+  },
+  {
+    "key": "CESAR DAVID CAMARGO CERRON",
+    "value": 41078
+  },
+  {
+    "key": "CHRISTIAN  PEREZ LINARES",
+    "value": 41075
+  },
+  {
+    "key": "DEYBI JERSON MONSALVE JULON",
+    "value": 41074
+  },
+  {
+    "key": "Wellinton Junnior Ramírez Allemant",
+    "value": 41072
+  },
+  {
+    "key": "YHEFFER PLEYSER MORANTES SANCHEZ",
+    "value": 41071
+  },
+  {
+    "key": "FERNANDO FRANKLIN SANCHEZ RODRIGUEZ",
+    "value": 41070
+  },
+  {
+    "key": "Edwin Giancarlos Mujica  Salinas",
+    "value": 41069
+  },
+  {
+    "key": "Miguel Eduardo Blanco  Parra",
+    "value": 41031
+  },
+  {
+    "key": "JAVIER EVER LLUCHO VASQUEZ",
+    "value": 41029
+  },
+  {
+    "key": "STEVE HINOJO  LAZARO",
+    "value": 41025
+  },
+  {
+    "key": "JOSE MANUEL MURGA CERNA",
+    "value": 41021
+  },
+  {
+    "key": "Jorge Armando OCHOA AJALCRIÑA",
+    "value": 41019
+  },
+  {
+    "key": "Alexander Steven Anicama  Martinez",
+    "value": 41018
+  },
+  {
+    "key": "CARLOS EDUARDO CARRASCO  YACO",
+    "value": 40989
+  },
+  {
+    "key": "GARY RAY YBAÑEZ MENDEZ",
+    "value": 40988
+  },
+  {
+    "key": "KEVIN DARWIN ASCON RAMIREZ",
+    "value": 40987
+  },
+  {
+    "key": "BENJAMIN SNEYDER BARRON  TRILLO",
+    "value": 40986
+  },
+  {
+    "key": "Alberick Alexis CASTRO ALONZO",
+    "value": 40954
+  },
+  {
+    "key": "Jorge Eduardo  Velez del Castillo Trejo",
+    "value": 40950
+  },
+  {
+    "key": "JAIR  SANDOVAL  CENEPO",
+    "value": 40944
+  },
+  {
+    "key": "MOISES ALEXANDER QUISPE ZALAZAR ",
+    "value": 40941
+  },
+  {
+    "key": "FREDY JHONEL  FERMINA LINO",
+    "value": 40932
+  },
+  {
+    "key": "WALTER ESPIRITU GALLO",
+    "value": 40931
+  },
+  {
+    "key": "JHORDY MANUEL  PACAYA  TEAGUA",
+    "value": 40930
+  },
+  {
+    "key": "Jhonny Victor Ramos Pozo",
+    "value": 40929
+  },
+  {
+    "key": "VICTOR MIGUEL TEJADA GALLARDO",
+    "value": 40913
+  },
+  {
+    "key": "JORGE MANUEL SOLER RIVERA",
+    "value": 40815
+  },
+  {
+    "key": "ROBERTO SAAVEDRA TENAZOA",
+    "value": 40794
+  },
+  {
+    "key": "Kenyi Yandir Hidalgo Hidalgo",
+    "value": 40793
+  },
+  {
+    "key": " MIGUEL EDUARDO CRUZ SANTACRUZ",
+    "value": 40761
+  },
+  {
+    "key": "ALEXIS BILLIGRAN HERNANDEZ JIMENEZ",
+    "value": 40756
+  },
+  {
+    "key": "JOHANAN CALDERON CACERES",
+    "value": 40725
+  },
+  {
+    "key": "Cristhofer Nail Navarro Lopez",
+    "value": 40724
+  },
+  {
+    "key": "Bryam Ramiro MACARLUPU AGUILAR",
+    "value": 40716
+  },
+  {
+    "key": "GILBER RODRIGUEZ SOTO",
+    "value": 40714
+  },
+  {
+    "key": "SAMUEL SERRATE CARRASCO",
+    "value": 40637
+  },
+  {
+    "key": "NAHUM USHIÑAHUA REATEGUI",
+    "value": 40561
+  },
+  {
+    "key": "JONNY JUSSETT JUSSET BELLODAS DESCALZI",
+    "value": 40528
+  },
+  {
+    "key": "TITO MARTIN LATORRE VALDIVIA",
+    "value": 40527
+  },
+  {
+    "key": "FLOR DE MARIA TANTA HUAMANI",
+    "value": 40524
   }
 ]
 
-const builder = () => {
-    return data.data.data.reduce((acc, item) => {
-        if(item.user_status_id === 73){
-            acc.push({
-                key: item.user_fullname,
-                value: item.user_id
-            })
-        }
-        return acc
-    }, [])
-}
 
-// console.log(JSON.stringify(builder(), null, 2));
+// const builder = () => {
+//     return data.data.data.reduce((acc, item) => {
+//         if(item.user_status_id === 73){
+//             acc.push({
+//                 key: item.user_fullname,
+//                 value: item.user_id
+//             })
+//         }
+//         return acc
+//     }, [])
+// }
+
+console.log(clear, null, 2);
 
 
-console.log(clear.length)

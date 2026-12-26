@@ -1,15 +1,15 @@
 @import "tailwindcss";
 @import "@heroui/styles"; 
 
-@source "./popup/**/*.{ts,tsx}";
-@source "./content/**/*.{ts,tsx}"; 
-@source "./main.tsx";
+@source "../**/*.{ts,tsx}";
+@source "../../content/**/*.{ts,tsx}"; 
+@source "../../../../../src/main.tsx";
 
 :root {
   color-scheme: dark;
 }
 
-html, body {
+#popup-root, #root {
   width: 350px;
   min-height: 490px;
   margin: 0;
